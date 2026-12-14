@@ -15,6 +15,7 @@ SPDX-License-Identifier: MIT
     <img src="https://img.shields.io/badge/Standards-JPKI%20%7C%20OID4VC%20%7C%20ISO%2018013--5-1793D1?style=flat-square" alt="Standards" />
     <img src="https://img.shields.io/badge/Implementation-Zig%20%7C%20C%20%7C%20Linux-F7A41D?style=flat-square&logo=zig&logoColor=white" alt="Implementation" />
     <img src="https://img.shields.io/badge/Security-PQC--Ready%20%7C%20OHTTP-blueviolet?style=flat-square" alt="Security" />
+    <a href="https://github.com/sponsors/tsukumoakito"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" /></a>
   </p>
 </div>
 
@@ -50,3 +51,11 @@ This GitLab group serves as an official mirror of our active development. For co
 - **応用暗号・実務不保持プロトコル：** ゼロ知識証明（Noir, Circom, Halo2, zkVM）、信用スコア非依存の帯域制御（**RLN**）、**MACI**＋準同型集計（TFHE/SEAL）による秘匿電子投票、**ブラインド通信中継**・**前方秘匿エフェメラル配送暗号**、多者間合意の**非常時閾値 MPC エスクロー**、対 **HNDL** ハイブリッド耐量子暗号（ML-KEM, ML-DSA）
 - **ハードウェア RoT・機密計算・通信プライバシー：** **OpenTitan / RISC-V**・TPM 2.0・AMD SEV-SNP / Intel TDX アテステーション、**2ホップ分離 Attested OHTTP（RFC 9458）** による IPv6 追跡遮断、特定クラウド管轄権に依存しないクライアント完結暗号化、検証可能透明性ログ
 - **システム実装と規律：** **Zig / C / Linux**（GC レス・`mlock`・明示的ゼロクリア・`comptime`・WASM・`libxev`・APDU 直接処理）、**Reproducible Builds**、**REUSE 3.3** 準拠および暗号学的署名による透明性の高い開発ガバナンス
+
+---
+
+## 🤝 Sponsorship & Collaboration / 支援・技術連携
+
+**ZK-Sovereignty Japan** is an independent, vendor-neutral research and engineering initiative. You can support ongoing open-source protocol development via **[GitHub Sponsors (@tsukumoakito)](https://github.com/sponsors/tsukumoakito)**. For grant collaboration, architecture reviews, or zero-retention eKYC migration consulting, please contact `tsukumoakito99@duck.com` (PGP key available on the [maintainer profile](https://codeberg.org/tsukumoakito)).
+
+当機構のオープンソース実装および個人情報非保持型アイデンティティ基盤の研究開発は、**[GitHub Sponsors (@tsukumoakito)](https://github.com/sponsors/tsukumoakito)** よりご支援いただけます。改正犯収法対応（撮影型 eKYC 廃止に向けたゼロ保持本人確認設計）等の設計レビュー・技術診断のご相談は、`tsukumoakito99@duck.com` までお問い合わせください。
