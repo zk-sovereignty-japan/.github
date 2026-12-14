@@ -16,6 +16,7 @@ SPDX-License-Identifier: MIT
     <img src="https://img.shields.io/badge/Implementation-Zig%20%7C%20C%20%7C%20Linux-F7A41D?style=flat-square&logo=zig&logoColor=white" alt="Implementation" />
     <img src="https://img.shields.io/badge/Security-PQC--Ready%20%7C%20OHTTP-blueviolet?style=flat-square" alt="Security" />
     <img src="https://img.shields.io/badge/REUSE-3.3%20Compliant-green?style=flat-square" alt="REUSE Compliant" />
+    <a href="https://github.com/sponsors/tsukumoakito"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" /></a>
   </p>
 </div>
 
@@ -75,3 +76,13 @@ Our mission is to eliminate these structural vulnerabilities mathematically rath
 - **システムレベル実装と開発ガバナンス**
   - **Zig / C / Linux** による GC レス・決定論的実装（`mlock`・明示的メモリゼロクリア、`comptime` 検証、単一バイナリ / **WASM** / ベアメタル展開、`libxev` / `io_uring` 高速 OHTTP リレー、**PCSC-Lite / APDU** 直接処理）
   - **REUSE 3.3** 準拠のライセンス管理、暗号学的署名、**Reproducible Builds（再現可能なビルド）**、公開インフラから分離された厳格なシークレット管理規律の徹底
+
+---
+
+## 🤝 Sponsorship & Collaboration / 支援・技術連携
+
+**ZK-Sovereignty Japan** is maintained as an independent, vendor-neutral research and engineering initiative. You can support ongoing open-source protocol development (Zig APDU/ZKP implementations, Attested OHTTP relays, and Zero-Data-Retention standards) via **[GitHub Sponsors (@tsukumoakito)](https://github.com/sponsors/tsukumoakito)**.
+
+For grant collaboration, architecture reviews, or zero-retention identity consulting (including migration away from image-upload eKYC toward cryptographic IC verification), please contact `tsukumoakito99@duck.com` (PGP key available on the [maintainer profile](https://codeberg.org/tsukumoakito)).
+
+当機構のオープンソース実装および個人情報非保持型アイデンティティ基盤の研究開発は、**[GitHub Sponsors (@tsukumoakito)](https://github.com/sponsors/tsukumoakito)** より継続的にご支援いただけます。また、改正犯収法対応（撮影型 eKYC 廃止に向けたゼロ保持本人確認設計）をはじめとする設計レビュー・共同研究・技術診断のご相談は、`tsukumoakito99@duck.com` までお問い合わせください。
